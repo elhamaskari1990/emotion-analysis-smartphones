@@ -1,0 +1,126 @@
+Brand,Model,Review_en,predicted_emotion,score_sadness,score_joy,score_love,score_anger,score_fear,score_surprise,predicted_sentiment
+samsung,Galaxy A56 5G,"The price-performance ratio is unbeatable! Features/functions—let's call them manageable, but also slightly above average.",joy,0.00125967,0.995445609,0.001250393,0.000991715,0.000476079,0.00057662,POSITIVE
+samsung,Galaxy A56 5G,"Good battery life, stable, good camera.",joy,0.00113194,0.994365692,0.001722786,0.001579394,0.000613451,0.00058682,POSITIVE
+samsung,Galaxy A56 5G,"Nice phone, very different from my previous phone, the A50.",joy,0.001801213,0.981990218,0.009458605,0.004738646,0.000741044,0.001270244,POSITIVE
+samsung,Galaxy A56 5G,I am extremely satisfied. It is currently running optimally while gaming.,joy,0.000686293,0.995900214,0.001077645,0.001082288,0.000517677,0.000735993,POSITIVE
+samsung,Galaxy A56 5G,"All in all, a good smartphone with outstanding workmanship.",joy,0.000499791,0.995743573,0.001670511,0.000824737,0.000424755,0.000836746,POSITIVE
+samsung,Galaxy A56 5G,"Great phone so far, for a mid-range model and an average person in everyday use, it's excellent for the price.",joy,0.000757912,0.995516717,0.001194834,0.000944828,0.00051338,0.001072457,POSITIVE
+samsung,Galaxy A56 5G,"A headline is, of course, somewhat exaggerated. But the A56 actually runs so quickly and smoothly and has such good high-end features that I see no point in upgrading to a higher model.",joy,0.054927997,0.883320332,0.003688522,0.033629049,0.020811388,0.003622782,POSITIVE
+samsung,Galaxy A56 5G,"Transferring the settings from my old Samsung phone went smoothly. After using it for about two weeks, my conclusion is that I would buy this phone again anytime.",joy,0.001429935,0.993429482,0.001110156,0.001789343,0.001363891,0.000877168,NEGATIVE
+samsung,Galaxy A56 5G,"The cell phone has a great resolution, a clear screen, a great display, a nice size, and fits comfortably in your hand.",joy,0.000636616,0.995696425,0.001923584,0.000736386,0.000481302,0.000525688,POSITIVE
+samsung,Galaxy A56 5G,"The mobile phone was delivered securely packaged. After charging, the entire system was transferred from the old mobile phone to the new one via cable, following detailed instructions. No problems occurred during this process.",joy,0.018112555,0.94871366,0.003077292,0.014834349,0.013234284,0.002027738,NEGATIVE
+samsung,Galaxy A56 5G,"""I'm satisfied with the phone.
+It has many features, although some features were better on my Oppo A 74, but I can live with that. All in all, the Samsung is better, and I would recommend it.""",joy,0.001391024,0.993155181,0.001998732,0.001779772,0.000734456,0.000940791,POSITIVE
+samsung,Galaxy A56 5G,"Good solid quality, as always from Samsung. The only downside is that you can no longer insert a second SIM card or microSD card.",joy,0.012906739,0.965983689,0.003031275,0.010983851,0.005879747,0.001214666,POSITIVE
+samsung,Galaxy A56 5G,"There was a minor issue with the shipping date. However, the Amazon team was very knowledgeable and helpful. With only a few days' delay, I received the delivery, and everything was fine, as usual with Amazon.",joy,0.000876124,0.994959474,0.001290255,0.001038557,0.000953218,0.000882332,POSITIVE
+samsung,Galaxy A56 5G,Top device. Just as it should be.,joy,0.00534801,0.979897916,0.002986777,0.007969647,0.002666133,0.001131485,POSITIVE
+samsung,Galaxy A56 5G,"Everything was great, would love to come back again.",joy,0.001086417,0.995429873,0.00184497,0.000734106,0.000402516,0.000502218,POSITIVE
+samsung,Galaxy A56 5G,A smartphone at a fair price is currently my favorite.,joy,0.002533376,0.728065073,0.260289937,0.005523445,0.001166676,0.002421485,POSITIVE
+samsung,Galaxy A56 5G,"A super cute cell phone. It's a little more neutral pink than in the picture, but I like it better that way. It's also very functional.",joy,0.000695656,0.996041179,0.001161154,0.000948216,0.000522845,0.000630975,POSITIVE
+samsung,Galaxy A56 5G,"There is nothing wrong with the item; it was intended as a gift, but unfortunately it was not accepted.",joy,0.005445343,0.9537642,0.033834953,0.004921145,0.001071116,0.000963211,NEGATIVE
+samsung,Galaxy A56 5G,Nice smartphone.,joy,0.001376429,0.983016908,0.011030301,0.003096319,0.000737132,0.0007429,POSITIVE
+samsung,Galaxy A56 5G,"Very good mobile phone, even for the older generation. Easy to use, good handling, very good photo quality.",joy,0.001169052,0.994783103,0.001273451,0.001395949,0.000658118,0.000720241,POSITIVE
+samsung,Galaxy A16 4GB,Best price I found. Device in perfect condition and delivered quickly.,joy,0.001018545,0.995286167,0.001091571,0.001185464,0.000734036,0.000684244,POSITIVE
+samsung,Galaxy A16 4GB,great phone!!,joy,0.002602576,0.98641032,0.002679305,0.003832143,0.001328834,0.003146852,POSITIVE
+samsung,Galaxy A16 4GB,The phone is good,joy,0.002673532,0.989159167,0.002396391,0.003568663,0.001295695,0.000906529,POSITIVE
+samsung,Galaxy A16 4GB,Everything went ok - I got the phone in orig. packing and as described.,joy,0.007572642,0.977021158,0.002098555,0.008012126,0.003968352,0.001327126,POSITIVE
+samsung,Galaxy A16 4GB,Very good mobile phone,joy,0.001288062,0.988421738,0.00303544,0.003876985,0.001422925,0.001954929,POSITIVE
+samsung,Galaxy A16 4GB,"I used the A15 before, and there's no comparison. The A16 is considerably better. It has a larger display, it's faster and more responsive, and the colors are very natural.",joy,0.001179515,0.99377656,0.001124794,0.001508857,0.001111793,0.001298538,POSITIVE
+samsung,Galaxy A16 4GB,"My uncle is very happy with his new smartphone, easy to set up and easy to use even for the older generation",joy,0.000904279,0.995853543,0.001202287,0.00090715,0.000512996,0.000619767,POSITIVE
+samsung,Galaxy A16 4GB,"I'm not recommending it. By the way, the review refers only to the transaction and not to the phone itself.",joy,0.042475481,0.709533215,0.016591238,0.194924027,0.030829115,0.005647033,NEGATIVE
+samsung,Galaxy A16 4GB,"The Samsung Galaxy A16 4G offers a smooth and enjoyable user experience. Its large screen, good battery life, and stable performance make it an excellent choice for professional or everyday use.",joy,0.000619413,0.99653244,0.000946763,0.000751687,0.000485479,0.000664018,POSITIVE
+samsung,Galaxy A16 4GB,"A great phone, no frills but it lets you do the same things as a high-end phone, unbeatable quality and price",joy,0.000715908,0.995769382,0.001722885,0.000739973,0.000385011,0.000666884,POSITIVE
+samsung,Galaxy A16 4GB,Perfect device does everything I expected thxs .,joy,0.00091475,0.995471597,0.001551003,0.000869172,0.000520436,0.000673098,POSITIVE
+samsung,Galaxy A16 4GB,"Worked great, fast delivery",joy,0.004510966,0.98529911,0.002767636,0.0052721,0.001026332,0.00112393,POSITIVE
+samsung,Galaxy A16 4GB,"Simple, enough for easy use",joy,0.00344507,0.986699462,0.002393983,0.004453529,0.001745077,0.001262881,POSITIVE
+samsung,Galaxy A16 4GB,everything worked out wonderfully,joy,0.001367853,0.994746983,0.001088089,0.001293375,0.000694242,0.00080948,POSITIVE
+samsung,Galaxy A16 4GB,"the phone is great, I highly recommend it",joy,0.000694842,0.994083703,0.003329466,0.000746739,0.000342209,0.000803048,POSITIVE
+samsung,Galaxy A16 4GB,At this price you can't go wrong.,joy,0.127772719,0.481896579,0.01023206,0.29094556,0.082274452,0.006878647,POSITIVE
+samsung,Galaxy A16 4GB,Power adapter and smartphone get very warm when charging,joy,0.003308235,0.63335824,0.346865654,0.010542382,0.002693684,0.003231868,POSITIVE
+samsung,Galaxy A16 4GB,Absolutely brilliant as an entry-level phone.,joy,0.00124012,0.993936479,0.000847875,0.001679602,0.000900793,0.001395344,POSITIVE
+samsung,Galaxy A16 4GB,"Overall, it's a very good phone for the price and perfectly adequate for everyday use.",joy,0.000936661,0.995509028,0.001210714,0.001108265,0.000567888,0.000667392,POSITIVE
+samsung,Galaxy A16 4GB,"The phone is great, I highly recommend it.",joy,0.000686007,0.994086504,0.003350658,0.000815442,0.000337475,0.000723798,POSITIVE
+samsung,Galaxy S25 Ultra,Top mobile photos clear and clean also the operation very good,joy,0.001578529,0.993554771,0.001274155,0.002109456,0.000888321,0.0005947,POSITIVE
+samsung,Galaxy S25 Ultra,"The best smartphone currently available.
+Battery life, features, and quality",joy,0.001395059,0.992625892,0.001954183,0.00220934,0.000944821,0.000870541,POSITIVE
+samsung,Galaxy S25 Ultra,"Great phone, great price, takes beautiful pictures",joy,0.001436637,0.975196719,0.020031238,0.001480298,0.000665695,0.001189491,POSITIVE
+samsung,Galaxy S25 Ultra,I am so happy with this phone and order.,joy,0.000927767,0.995759904,0.001420444,0.000897752,0.000442314,0.000551828,POSITIVE
+samsung,Galaxy S25 Ultra,"Very good phone, I am absolutely satisfied with the phone,",joy,0.00065319,0.996052504,0.001026584,0.000980667,0.000537505,0.00074947,POSITIVE
+samsung,Galaxy S25 Ultra,"Samsung's flagship, the photo, video quality in Normal or selfies is breathtaking.",joy,0.000557219,0.994591177,0.002277398,0.000670594,0.000551454,0.001352163,POSITIVE
+samsung,Galaxy S25 Ultra,Fast delivery of a well-functioning S25 Ultra in the Netherlands for a low price,joy,0.002212348,0.989816308,0.001578806,0.003523872,0.001733038,0.001135757,POSITIVE
+samsung,Galaxy S25 Ultra,The best phone I've ever had.,joy,0.004332761,0.985014856,0.004261679,0.003676726,0.001358095,0.001355924,POSITIVE
+samsung,Galaxy S25 Ultra,"I was a bit skeptical at first because of the unprofessional pictures, but everything worked out great. Thank you.",fear,0.003443978,0.158231571,0.003246936,0.01076534,0.803019702,0.021292493,POSITIVE
+samsung,Galaxy S25 Ultra,"Complete satisfaction, delivery as stated even a day earlier.",joy,0.002043069,0.991153657,0.001979317,0.0030564,0.001006312,0.000761289,POSITIVE
+samsung,Galaxy S25 Ultra,"Very good design, for the Samsung S25 Ultra 256 GB, many radio zones that leave nothing to be desired....",joy,0.001245273,0.990556717,0.005159511,0.001875092,0.000568495,0.000594963,POSITIVE
+samsung,Galaxy S25 Ultra,"Great device, for a longer time",joy,0.003435602,0.987733245,0.002462403,0.003319558,0.001353257,0.001695921,POSITIVE
+samsung,Galaxy S25 Ultra,"Great phone, very easy to use.",joy,0.000983392,0.994639575,0.001307137,0.001142953,0.00068645,0.001240644,POSITIVE
+samsung,Galaxy S25 Ultra,Perfect. Great phone. No complaints,joy,0.002324778,0.991523981,0.002039083,0.002397009,0.000843072,0.000872134,POSITIVE
+samsung,Galaxy S25 Ultra,The phone doesn't work and the camera is broken.,sadness,0.988668621,0.001204244,0.000579782,0.003605662,0.005338939,0.000602717,NEGATIVE
+samsung,Galaxy S25 Ultra,"Looking for the best android phone then stop looking this is the best phone, this phone will not disappoint you.",joy,0.085654505,0.794239342,0.009277176,0.088865213,0.018735861,0.003227838,POSITIVE
+samsung,Galaxy S25 Ultra,"Samsung's flagship, the photo, video quality in Normal or selfies is breathtaking.",joy,0.000557219,0.994591177,0.002277398,0.000670594,0.000551454,0.001352163,POSITIVE
+samsung,Galaxy S25 Ultra,Samsung is still buying quality,joy,0.004867822,0.976662159,0.00433822,0.010200412,0.002528979,0.001402334,POSITIVE
+samsung,Galaxy S25 Ultra,"Great, super happy with it, meets the specifications as stated in the webshop.",joy,0.000930797,0.995348871,0.001362694,0.001224253,0.000552262,0.000581023,POSITIVE
+samsung,Galaxy S25 Ultra,"I'm happy with it. However, I keep having problems with the inductive charging. When I place the device in the charging cradle in the evening, it shows 1-2 hours of charging time.",joy,0.009249652,0.969471693,0.001968585,0.009304646,0.008114559,0.001890826,NEGATIVE
+Apple,iphone 16e,Great device. Completely hassle-free setup. Very fast. Excellent battery life,joy,0.000972179,0.99549675,0.001087205,0.000962144,0.00055625,0.000925496,POSITIVE
+Apple,iphone 16e,Very good price on Amazon. Very secure delivery of this expensive item.,joy,0.001413812,0.993763268,0.001488387,0.0018538,0.000876431,0.00060447,POSITIVE
+Apple,iphone 16e,"For a current iPhone, it offers excellent value for money!",joy,0.00090807,0.994677544,0.001382624,0.001318356,0.000650014,0.001063474,POSITIVE
+Apple,iphone 16e,"It's simply a great phone: a good camera, a fast processor, and a fantastic battery.",joy,0.000578906,0.995487392,0.001115225,0.000683264,0.000673317,0.001461735,POSITIVE
+Apple,iphone 16e,"it's a great phone with a modern processor. The camera is good enough for me, the main processor is fast, and the display is bright enough.",joy,0.000624704,0.996070147,0.000970667,0.000815432,0.000589135,0.000929845,POSITIVE
+Apple,iphone 16e,"A lightweight and easy-to-use iPhone. Setup was quick, and the price was good. The phone feels good in the hand and is lightweight.",joy,0.000739699,0.996137083,0.000971759,0.000784159,0.000708108,0.000659156,NEGATIVE
+Apple,iphone 16e,"A full-fledged iPhone 16 at a low price. The 16e doesn't have such a high-quality case, and the camera isn't as powerful. It doesn't matter to me, as I prefer a colored protective case anyway.",joy,0.004842759,0.98500824,0.003573207,0.004622081,0.001282237,0.00067155,NEGATIVE
+Apple,iphone 16e,"I purchased the iPhone 16e as a successor to the SE 2nd generation, because it was experiencing network dropouts. Transferring data from the predecessor via Bluetooth was very easy; a complete copy was created in no time.",sadness,0.571308732,0.306999564,0.00512873,0.06568227,0.047304504,0.003576176,NEGATIVE
+Apple,iphone 16e,"Great phone with everything you really need. Shipping and delivery via Amazon were fast and reliable, and secured with a one-time password.",joy,0.000788252,0.996068239,0.001264381,0.000836293,0.000519066,0.000523917,POSITIVE
+Apple,iphone 16e,"I'm really satisfied with the iPhone 16e.It's fast, the battery lasts all day, and the camera is great for everyday use.",joy,0.000671698,0.995970786,0.00109912,0.001000474,0.000485069,0.000772778,POSITIVE
+Apple,iphone 16e,"Aside from the single camera and the smaller screen, I don't notice any difference in daily use. Fantastic battery life – the absolute best value for money in my opinion!",joy,0.000666041,0.990202904,0.002077529,0.001086759,0.001152481,0.004814289,POSITIVE
+Apple,iphone 16e,"If you can't decide between the e or the standard 16, I recommend asking yourself how important the new nodge, the lack of a 0.5-inch zoom, and the side button are to you.",joy,0.013732191,0.944351137,0.005533999,0.022562061,0.010331686,0.003488968,NEGATIVE
+Apple,iphone 16e,"Very satisfied. Excellent smartphone for the commute. Excellent battery life. Good cell reception. Lightweight. I'm also happy with the photos, despite the single camera.",joy,0.000739472,0.996359885,0.001122961,0.000796378,0.00040133,0.00058001,POSITIVE
+Apple,iphone 16e,"This time they 'made a mistake' and put a bigger battery.Apart from that, it's still the same simple, correct, error-free",joy,0.035168156,0.918944836,0.003591388,0.029826231,0.010101205,0.00236832,NEGATIVE
+Apple,iphone 16e,Visually and functionally ok,joy,0.001737548,0.992962182,0.000967077,0.00226693,0.001182168,0.000884102,POSITIVE
+Apple,iphone 16e,"I am very satisfied with the phone, it takes very good pictures and is easy to use even for people over 50.",joy,0.000671338,0.99599272,0.001346372,0.000915491,0.000422762,0.000651257,POSITIVE
+Apple,iphone 16e,"Fast delivery, you quickly get used to the switch from Smart to iPhone.",joy,0.001254552,0.994134963,0.00106101,0.001660067,0.000855925,0.001033544,NEGATIVE
+Apple,iphone 16e,"I love the phone. It's easy to use, I got used to it quickly. It's what I wanted.",joy,0.003805146,0.986975074,0.005245828,0.002569242,0.000692227,0.000712514,POSITIVE
+Apple,iphone 16e,"It does everything I need and require. Setting it up was a breeze. I don't need a hundred cameras either, so I chose the e. I'm deducting one star anyway, because an iPhone costs almost nothing to manufacture, and we're still being ripped off by Apple.",anger,0.44848001,0.049818456,0.007839805,0.481475502,0.008555238,0.003830932,NEGATIVE
+Apple,iphone 16e,"As always with Apple, turn it on and get started - it works, is almost self-explanatory and technically sophisticated!",joy,0.001242917,0.994111717,0.001180902,0.001800505,0.000783873,0.000880067,POSITIVE
+Apple,iphone 15,"he Apple iPhone 15 impresses across the board! It offers a modern design that feels comfortable in the hand and a bright, color-rich display that's perfect for everyday use, gaming, and media consumption.",joy,0.000438684,0.996302009,0.00120342,0.000527356,0.000623748,0.0009048,POSITIVE
+Apple,iphone 15,"The iPhone 15 doesn't bring any revolutionary innovations, but rather consistent further development.",joy,0.001570069,0.993329048,0.001054851,0.002064257,0.001048294,0.000933407,POSITIVE
+Apple,iphone 15,"The iPhone itself (wow!), a USB-C charging cable (finally!), and typically simple yet elegant Apple packaging – beautifully designed,",joy,0.000587675,0.995286047,0.00193177,0.000851519,0.000531746,0.000811175,POSITIVE
+Apple,iphone 15,"The bright, razor-sharp display, with its vibrant colors, is particularly impressive. The camera also delivers impressive results – razor-sharp photos, even in less than ideal lighting conditions.",joy,0.000817152,0.995132864,0.001064481,0.001231384,0.000661581,0.001092551,POSITIVE
+Apple,iphone 15,"The iPhone is really very good, the camera is great and the quality is great. I think the good thing is that it's now USB-C, which is much better.",joy,0.00074578,0.995905876,0.00153923,0.000841525,0.000403788,0.000563811,POSITIVE
+Apple,iphone 15,I'm incredibly dissatisfied and take the heat issue very seriously; it wasn't there before but now persists. I don't know if it's due to iOS 18.5. But it's the most expensive iPhone I've ever bought (around €800).,anger,0.004966923,0.003032709,0.00197396,0.986710727,0.001884052,0.00143175,POSITIVE
+Apple,iphone 15,"Super iPhone, but the battery wear has reduced significantly after one year",joy,0.021228904,0.952974439,0.003904403,0.016108366,0.003811703,0.00197209,NEGATIVE
+Apple,iphone 15,Everyone is probably familiar with Apple products by now. The transaction through Amazon went smoothly.,joy,0.001887972,0.992760539,0.00108359,0.002063058,0.001270052,0.000934849,POSITIVE
+Apple,iphone 15,"Cool phone, but a bit big for me.",joy,0.000450364,0.995434582,0.001774272,0.000908998,0.000435687,0.000996073,POSITIVE
+Apple,iphone 15,It's worth buying a new iPhone,joy,0.008454042,0.97317487,0.003975384,0.009724517,0.003180976,0.00149024,POSITIVE
+Apple,iphone 15,The delivery went smoothly. The product was flawless!,joy,0.000888025,0.995516956,0.000910296,0.001078136,0.000650512,0.000956039,POSITIVE
+Apple,iphone 15,Everything's great. Great phone.,joy,0.001140962,0.995666981,0.001449884,0.000791013,0.000430921,0.000520173,POSITIVE
+Apple,iphone 15,"very good, satisfied",joy,0.001077925,0.994442523,0.001388767,0.001713111,0.000658006,0.000719544,POSITIVE
+Apple,iphone 15,"Everything was great, very fast.",joy,0.001482823,0.995188832,0.000985194,0.001033621,0.000660556,0.000648984,POSITIVE
+Apple,iphone 15,a good cell phone,joy,0.002513691,0.985316217,0.003925161,0.004697382,0.001776185,0.001771298,POSITIVE
+Apple,iphone 15,"iPhone, happy as always.",joy,0.001072501,0.994913936,0.001906397,0.001101211,0.00042071,0.000585144,POSITIVE
+Apple,iphone 15,"Everything was great, fast shipping, would definitely order again",joy,0.000758931,0.996146917,0.001297369,0.0008019,0.000402525,0.000592328,POSITIVE
+Apple,iphone 15,Visually and technically flawless!,joy,0.000946087,0.994591415,0.00092073,0.001386065,0.000799546,0.001356042,POSITIVE
+Apple,iphone 15,Love my iPhone. I am very happy with the purchase.,joy,0.000896975,0.995695829,0.001714983,0.000798422,0.000380004,0.000513745,POSITIVE
+Apple,iphone 15,"The iPhone 15 is a good smartphone. It has a good, bright display: everything is easy to read even in bright sunlight.
+The cameras are also good. It feels really good and high-quality.",joy,0.000509008,0.996843576,0.00095774,0.000494784,0.000501583,0.000693224,POSITIVE
+Apple,iphone 13,"A top mobile phone, everything works great and I can only recommend it. I have no problems with the device and at this price it is really unbeatable.",joy,0.000780938,0.995890319,0.001699233,0.000734295,0.000361124,0.000534119,POSITIVE
+Apple,iphone 13,"The device looks OK, but the charging capacity of 62% doesn't match the minimum of 85% stated in the product description (excellent).",joy,0.000771335,0.996186912,0.000778776,0.000811403,0.000653769,0.000797835,NEGATIVE
+Apple,iphone 13,Excellent condition. Minor scratches almost cant even see them. The only thing that i didint like is that battery is 82% life. But other than that good.,joy,0.001555421,0.993004262,0.001718963,0.002020748,0.000757606,0.000942941,POSITIVE
+Apple,iphone 13,The iPhone is in top condition and has worked flawlessly so far,joy,0.000678197,0.995922685,0.000923284,0.000896814,0.000631599,0.00094747,POSITIVE
+Apple,iphone 13,"Honestly, feels brand new. Battery life? Solid. Camera? Crispy. Performance? No lag, just vibes. It’s giving flagship energy but for less cash.",joy,0.000924362,0.995600581,0.000897742,0.000990571,0.000603706,0.000983016,POSITIVE
+Apple,iphone 13,Great iPhone. Always refurbished as described and very good value compared to the price of a new iPhone.,joy,0.003227629,0.991523266,0.001754147,0.0020182,0.00078849,0.000688165,POSITIVE
+Apple,iphone 13,The phone is very good. The battery is still at 85 percent. Everything is perfect.,joy,0.000673391,0.996415615,0.001211177,0.000626936,0.000480453,0.000592405,POSITIVE
+Apple,iphone 13,"Great phone, super fast shipping. Everything was perfect. The phone arrived in top condition. Kudos to the seller.",joy,0.000867345,0.996112406,0.001092016,0.000749165,0.000454696,0.000724462,POSITIVE
+Apple,iphone 13,The battery was really bad,sadness,0.918361723,0.009887848,0.002268118,0.02551933,0.042114437,0.00184845,NEGATIVE
+Apple,iphone 13,So I am very satisfied the phone is general overhauled but very nice in a good condition,joy,0.000958712,0.995313406,0.001165173,0.001316567,0.000562855,0.000683297,POSITIVE
+Apple,iphone 13,"TOP! As described! Nothing to complain about. Happy to help!
+Like-new condition, no scratches. Highly recommended",joy,0.001816507,0.991102338,0.004433822,0.001460598,0.000387798,0.000798992,POSITIVE
+Apple,iphone 13,"Good, always happy to.",joy,0.001363428,0.992351472,0.002789255,0.002199244,0.000561835,0.000734912,POSITIVE
+Apple,iphone 13,I gave the Apple iPhone to my granddaughter and she is very happy with it.,joy,0.001632908,0.993367493,0.002940046,0.001151781,0.000439159,0.000468528,POSITIVE
+Apple,iphone 13,"First impression: The thing works, but it doesn't necessarily deserve the 'excellent' rating.
+We'll see what happens after a few weeks of use.",joy,0.001070442,0.995341897,0.001315712,0.000861856,0.000491249,0.000918779,NEGATIVE
+Apple,iphone 13,"Externally, there are no visible signs of previous use. It works perfectly (about three weeks after delivery). I hope it stays that way.",joy,0.001556553,0.994598508,0.001561208,0.00101084,0.000696466,0.000576503,POSITIVE
+Apple,iphone 13,Arrived quickly and as expected.,joy,0.071475632,0.798293471,0.005825209,0.065578826,0.053625982,0.005200875,POSITIVE
+Apple,iphone 13,"We ordered the phone with excellent service, and then it was damaged on the corner. I think that's a shame.",sadness,0.982394636,0.006738731,0.001339033,0.003742565,0.004867948,0.000917028,NEGATIVE
+Apple,iphone 13,"Everything as expected, everything works perfectly, I can happily recommend it.",joy,0.000920813,0.995135009,0.00177117,0.001142869,0.000480264,0.00054991,POSITIVE
+Apple,iphone 13,"Very nice, as described. Battery at 87%",joy,0.001581407,0.908781469,0.078896947,0.005170515,0.001489273,0.004080396,POSITIVE
+Apple,iphone 13,"good, but too expensive",joy,0.003559608,0.986893892,0.002868577,0.004017493,0.001248124,0.001412246,NEGATIVE
